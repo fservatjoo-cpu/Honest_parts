@@ -256,6 +256,24 @@
   .deal-cta{font-size:13.5px;font-weight:600;color:var(--accent);}
 
   /* Used parts finder */
+  /* Quick used-parts search (same design as used-parts.html) */
+  .qs{background:var(--bg-panel);border:2px solid var(--accent);border-radius:14px;padding:22px 20px;}
+  .qs h2{margin:4px 0 6px;font-size:26px;line-height:1.2;color:var(--paper);}
+  .qs-sub{margin:0 0 14px;color:var(--muted);font-size:15.5px;line-height:1.5;}
+  .qs-sub b{color:var(--paper);}
+  .qs-row{display:flex;gap:10px;flex-wrap:wrap;}
+  .qs-row input{flex:1 1 240px;min-width:0;font:inherit;font-size:16px;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:#1B1F22;color:var(--paper);}
+  .qs-row input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent);}
+  .qs-row button{flex:0 0 auto;font:inherit;font-weight:700;font-size:16px;padding:13px 22px;border:0;border-radius:999px;background:var(--accent);color:#fff;cursor:pointer;}
+  .qs-row button:hover{filter:brightness(1.1);}
+  @media (max-width:520px){.qs-row button{flex:1 1 100%;}}
+  .qs-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;}
+  .qs-chips span{color:var(--muted);font-size:14px;margin-right:2px;}
+  .qs-chips a{font-size:14px;color:var(--paper);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;}
+  .qs-chips a:hover{border-color:var(--accent);color:var(--accent);}
+  .qs-note{margin:14px 0 0;font-size:13.5px;color:var(--muted);line-height:1.45;}
+  .qs-note a{color:var(--accent);}
+  .qs-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
   .used-parts-tile{
     display:block;
     width:100%;
@@ -802,15 +820,17 @@
   </section>
 
   <section id="usedParts">
-    <p class="section-label">SAVE MONEY</p>
-    <div class="used-parts-tile" onclick="document.getElementById('usedPartsBox').classList.toggle('open')">
-      <h3>🔧 Need a Used Part?</h3>
-      <p>Real used listings, often at a fraction of the price. Tap to search.</p>
-    </div>
-    <div class="used-parts-box" id="usedPartsBox">
-      <input type="text" id="usedPartInput" placeholder="e.g. 2015 Honda Civic used alternator">
-      <a class="parts-link" id="usedPartsLink" href="#" target="_blank" rel="noopener sponsored" onclick="return buildUsedPartsLink()">Search Used Parts on eBay</a>
-      <p class="used-parts-note">Opens eBay, filtered to used-condition listings only.</p>
+    <div class="qs" id="usedPartsBox">
+      <p class="section-label">SEARCH USED PARTS NOW</p>
+      <h2>Need a used part? Find it in seconds</h2>
+      <p class="qs-sub">Type your car's year, make, model and the part. We'll open eBay with <b>used parts only</b>, often at a fraction of the new price.</p>
+      <form class="qs-row" onsubmit="return buildUsedPartsLink()">
+        <label for="usedPartInput" class="qs-sr">Car and part</label>
+        <input type="text" id="usedPartInput" placeholder="e.g. 2015 Toyota Camry alternator" autocomplete="off">
+        <button type="submit">Find used parts</button>
+      </form>
+      <div class="qs-chips"><span>Popular:</span><a href="https://www.ebay.com/sch/i.html?_nkw=used+alternator&amp;LH_ItemCondition=3000&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339211383&amp;customid=&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">Alternators</a><a href="https://www.ebay.com/sch/i.html?_nkw=used+headlight+assembly&amp;LH_ItemCondition=3000&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339211383&amp;customid=&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">Headlights</a><a href="https://www.ebay.com/sch/i.html?_nkw=used+side+mirror&amp;LH_ItemCondition=3000&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339211383&amp;customid=&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">Mirrors</a><a href="https://www.ebay.com/sch/i.html?_nkw=used+starter+motor&amp;LH_ItemCondition=3000&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339211383&amp;customid=&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">Starters</a><a href="https://www.ebay.com/sch/i.html?_nkw=used+oem+wheel&amp;LH_ItemCondition=3000&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339211383&amp;customid=&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">Wheels</a><a href="https://www.ebay.com/sch/i.html?_nkw=used+transmission&amp;LH_ItemCondition=3000&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339211383&amp;customid=&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">Transmissions</a></div>
+      <p class="qs-note">Opens eBay in a new tab. Always check the part number or ask the seller if it fits your VIN. Want help? <a href="used-parts.html#request">Send us a free request</a> and we'll search for you.</p>
     </div>
   </section>
 
@@ -1071,7 +1091,7 @@ PART_NEEDED: <specific part name>
     const url = 'https://www.ebay.com/sch/i.html?_nkw=' + encodeURIComponent(query) +
       '&LH_ItemCondition=3000' +
       '&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339211383&customid=&toolid=10001&mkevt=1';
-    window.location.href = url;
+    window.open(url, '_blank', 'noopener');
     return false;
   }
 
