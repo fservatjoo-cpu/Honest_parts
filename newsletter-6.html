@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Your Car Battery Dies in Winter (and How to Jump-Start It Safely) | The Honest Mile</title>
+<meta name="description" content="Why cold mornings kill car batteries, 6 warning signs a battery is failing, and a safe step-by-step jump-start guide anyone can follow.">
+<link rel="canonical" href="https://honestrideparts.com/newsletter-6.html">
+<meta property="og:title" content="Why Your Car Battery Dies in Winter (and How to Jump-Start It Safely)">
+<meta property="og:description" content="Why cold mornings kill car batteries, 6 warning signs a battery is failing, and a safe step-by-step jump-start guide anyone can follow.">
+<meta property="og:url" content="https://honestrideparts.com/newsletter-6.html">
+<meta property="og:type" content="article">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=IBM+Plex+Sans:wght@400&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one reading column, like a printed shop newsletter; odometer masthead, illustrated habit cards */
+:root{
+  --bg:#1B1F22; --panel:#23282B; --line:#333B40; --paper:#F4EFE6; --muted:#9AA1A8;
+  --accent:#E8590C; --accent-soft:rgba(232,89,12,.14);
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --read:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --ui:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--paper);font-family:var(--ui);font-size:17px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding-inline:18px;padding-block:24px 56px;display:flex;flex-direction:column;gap:32px}
+.topnav{display:flex;flex-wrap:wrap;gap:16px;font-weight:600}
+.topnav a{color:var(--paper);text-decoration:none}
+.topnav a:hover{color:var(--accent)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* masthead */
+.mast{display:flex;flex-direction:column;gap:14px;border-bottom:1px solid var(--line);padding-bottom:28px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.mast h1{font-family:var(--display);font-weight:800;font-size:clamp(46px,10vw,84px);line-height:.9;margin:0;text-transform:uppercase;letter-spacing:-.01em}
+.mast h1 span{color:var(--accent)}
+.odo{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.digits{display:inline-flex;gap:3px;background:#0d1012;border:1px solid var(--line);border-radius:8px;padding:6px}
+.digits b{font-family:var(--mono);font-weight:500;font-size:26px;width:24px;height:38px;display:grid;place-items:center;background:linear-gradient(#2a3034,#15191c 50%,#2a3034);border-radius:3px;color:var(--paper)}
+.digits b.last{color:var(--accent)}
+.odo small{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.mast p{margin:0;color:var(--muted);max-width:56ch}
+
+/* issue index */
+.issues{display:flex;flex-direction:column;gap:8px}
+.issues h2{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}
+.issues ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.issues a{display:flex;gap:12px;align-items:baseline;text-decoration:none;color:var(--paper);padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.issues a:hover{border-color:var(--accent)}
+.issues .no{font-family:var(--mono);font-size:13px;color:var(--accent);flex:none}
+.issues .new{margin-left:auto;font-family:var(--mono);font-size:11px;letter-spacing:.08em;background:var(--accent);color:#fff;padding:2px 8px;border-radius:999px;flex:none}
+
+/* article */
+article{display:flex;flex-direction:column;gap:22px;scroll-margin-top:16px}
+.ihead{display:flex;flex-direction:column;gap:10px}
+.ihead h2{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,48px);line-height:1;margin:0;text-transform:uppercase;text-wrap:balance}
+.prose{font-family:var(--read);font-size:19px;line-height:1.65;display:flex;flex-direction:column;gap:16px}
+.prose p{margin:0}
+.byline{display:flex;align-items:center;gap:12px}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--accent);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:22px;color:#fff;flex:none}
+.byline div{display:flex;flex-direction:column;line-height:1.3}
+.byline b{font-weight:700}
+.byline span{color:var(--muted);font-size:14px}
+
+.habit{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.art{background:#14181b;border-bottom:1px solid var(--line);display:grid;place-items:center;padding:18px}
+.art svg{width:100%;max-width:520px;height:auto;display:block}
+.hbody{padding:22px 22px 8px;display:flex;flex-direction:column;gap:14px}
+.hno{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.habit h3{font-family:var(--display);font-weight:800;font-size:30px;line-height:1.05;margin:0;text-transform:uppercase;text-wrap:balance}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);margin-top:12px}
+@media (max-width:560px){.facts{grid-template-columns:minmax(0,1fr)}}
+.facts div{padding:14px 22px;display:flex;flex-direction:column;gap:2px}
+.facts div+div{border-left:1px solid var(--line)}
+@media (max-width:560px){.facts div+div{border-left:0;border-top:1px solid var(--line)}}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin:0;font-weight:600}
+.shop{display:flex;justify-content:flex-start;padding:0 22px 22px}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:999px}
+.btn:hover{filter:brightness(1.08)}
+
+.check{background:var(--accent-soft);border:1px solid var(--accent);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.check h3{font-family:var(--display);font-weight:800;font-size:26px;margin:0;text-transform:uppercase}
+.check label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-size:17px}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--accent);flex:none}
+.check input:checked+span{text-decoration:line-through;color:var(--muted)}
+
+.lesson{font-family:var(--read);font-size:22px;line-height:1.45;border-left:4px solid var(--accent);padding-left:18px;margin:0}
+.next{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px dashed var(--line);border-radius:12px}
+.next span{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.sign{font-family:var(--read);font-size:19px;line-height:1.5}
+.sign p{margin:0}
+.fine{font-size:13.5px;color:var(--muted);display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:16px}
+.fine p{margin:0}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.tools{grid-template-columns:minmax(0,1fr)}}
+.tools a{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;color:var(--paper);display:flex;flex-direction:column;gap:4px}
+.tools a:hover{border-color:var(--accent)}
+.tools b{font-family:var(--display);font-size:22px;text-transform:uppercase}
+.tools span{color:var(--muted);font-size:15px}
+
+.btn.sm{padding:9px 16px;font-size:15px;align-self:flex-start;margin-top:4px}
+.stat{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+.stat div{display:flex;flex-direction:column}
+.stat b{font-family:var(--display);font-weight:800;font-size:44px;line-height:1}
+.stat div:last-child b{color:var(--accent)}
+.stat span{color:var(--muted);font-size:14px}
+.stat i{font-style:normal;font-size:28px;color:var(--muted)}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.stage-h{padding:20px 22px 4px;display:flex;flex-direction:column;gap:6px}
+.stage h3{font-family:var(--display);font-weight:800;font-size:30px;line-height:1.05;margin:0;text-transform:uppercase}
+.mlist{list-style:none;margin:0;padding:0}
+.mis{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:18px 22px;border-top:1px solid var(--line)}
+.mis:first-child{border-top:0}
+.mno{font-family:var(--mono);font-size:15px;color:var(--accent);padding-top:4px}
+.mis div{display:flex;flex-direction:column;gap:8px}
+.mis h4{margin:0;font-size:20px;line-height:1.25}
+.mis p{margin:0;font-family:var(--read);font-size:18px;line-height:1.6}
+
+/* Site header copied from the home page so every page has the same menu */
+.hrp-head{padding:28px 16px 20px;text-align:center;border-bottom:2px solid #E8590C;background:#1B1F22;margin-inline:-18px}
+.hrp-brand{display:flex;align-items:center;justify-content:center;gap:12px;text-decoration:none}
+.hrp-brand svg{width:34px;height:34px;color:#E8590C;flex-shrink:0}
+.hrp-brand b{font-family:'Oswald',"Arial Narrow",sans-serif;font-size:36px;font-weight:700;letter-spacing:.5px;color:#F4EFE6;line-height:1.1}
+.hrp-brand b span{color:#E8590C}
+.hrp-tag{margin:6px 0 0;font-size:15px;color:#8A9199;font-family:'IBM Plex Sans',sans-serif}
+.hrp-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 22px;margin-top:16px}
+.hrp-nav a,.hrp-nav .cur{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12.5px;letter-spacing:.6px;text-transform:uppercase;color:#F4EFE6;text-decoration:none;padding-bottom:4px;border-bottom:2px solid transparent}
+.hrp-nav a:hover,.hrp-nav a:focus-visible{color:#E8590C;border-bottom-color:#E8590C}
+.hrp-nav .cur{color:#E8590C;border-bottom-color:#E8590C}
+@media (max-width:480px){.hrp-brand b{font-size:28px}}
+</style>
+<style>
+.mini{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:16px}
+.mini a{text-decoration:none;color:var(--paper);font-family:var(--display);font-weight:800;font-size:28px;text-transform:uppercase}
+.mini a span{color:var(--accent)}
+.mini small{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.pager{grid-template-columns:minmax(0,1fr)}}
+.pager a{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--paper);display:flex;flex-direction:column;gap:2px}
+.pager a:hover{border-color:var(--accent)}
+.pager a.r{text-align:right}
+.pager small{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.pager span{font-weight:600}
+.lead{background:var(--panel);border:1px solid var(--accent);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--paper);display:block}
+.lead .art{border-bottom:1px solid var(--line)}
+.lead div.t{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px}
+.lead h2{font-family:var(--display);font-weight:800;font-size:clamp(30px,6vw,42px);line-height:1;margin:0;text-transform:uppercase;text-wrap:balance}
+.lead p{margin:0;color:var(--muted);font-family:var(--read);font-size:18px}
+.lead .btn{align-self:flex-start}
+.lead:hover{border-color:#ff7a2e}
+.tips{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+.tip{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px}
+@media (max-width:560px){.tip{grid-template-columns:minmax(0,1fr)}}
+.ticon{width:56px;height:56px;border-radius:14px;background:#14181b;border:1px solid var(--line);display:grid;place-items:center;color:var(--accent)}
+.ticon svg{width:34px;height:34px}
+.ticon svg *{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.tip>div{display:flex;flex-direction:column;gap:10px;min-width:0}
+.tip .hno{display:block}
+.tip h3{font-family:var(--display);font-weight:800;font-size:28px;line-height:1.05;margin:0;text-transform:uppercase;text-wrap:balance}
+.tip p{margin:0;font-family:var(--read);font-size:18px;line-height:1.6}
+.note{background:var(--accent-soft);border-left:3px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;font-size:16px}
+.note b{color:var(--accent)}
+.shops{display:flex;flex-wrap:wrap;gap:8px}
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px}
+@media (max-width:560px){.kit{grid-template-columns:minmax(0,1fr)}}
+.kit label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-size:17px}
+.kit input{width:20px;height:20px;margin-top:3px;accent-color:var(--accent);flex:none}
+.kit input:checked+span{text-decoration:line-through;color:var(--muted)}
+</style>
+<style>
+.pts{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-family:var(--read);font-size:18px;line-height:1.55}
+.pts b,.tip p b{color:var(--paper)}
+.flags{background:var(--panel);border:1px solid #c62f2f;border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:12px}
+.flags h3{font-family:var(--display);font-weight:800;font-size:26px;margin:0;text-transform:uppercase}
+.flags ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+@media (max-width:560px){.flags ul{grid-template-columns:minmax(0,1fr)}}
+.flags li{display:flex;gap:10px;align-items:flex-start;font-size:16.5px;line-height:1.4}
+.flags li span{color:#ff6b6b;font-weight:700;flex:none;width:18px}
+.steps{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:12px}
+.steps h3{font-family:var(--display);font-weight:800;font-size:26px;margin:0;text-transform:uppercase}
+.steps ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;font-family:var(--read);font-size:18px;line-height:1.55}
+.steps ol li::marker{color:var(--accent);font-family:var(--mono);font-weight:500}
+.mikebox{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:var(--accent-soft);border:1px solid var(--accent);border-radius:16px;padding:20px 22px}
+.mikebox div{display:flex;flex-direction:column;gap:4px;max-width:46ch}
+.mikebox b{font-family:var(--display);font-weight:800;font-size:26px;text-transform:uppercase;line-height:1.1}
+.mikebox p{margin:0;font-size:16.5px}
+.gbtns{display:flex;flex-wrap:wrap;gap:8px}
+.btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--accent);filter:none}
+.for{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.for b{color:var(--accent);font-weight:500}
+.who{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:12px}
+.who h3{font-family:var(--display);font-weight:800;font-size:26px;margin:0;text-transform:uppercase}
+.who ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+@media (max-width:560px){.who ul{grid-template-columns:minmax(0,1fr)}}
+.who li{font-size:16.5px;line-height:1.4}
+.who li b{color:var(--accent)}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;counter-reset:s}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 64px;position:relative;font-size:17px;line-height:1.5}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-family:var(--display);font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center}
+.steps li b{color:var(--paper)}
+.clamp{display:inline-block;font-family:var(--mono);font-size:12px;padding:2px 7px;border-radius:5px;margin-right:4px;vertical-align:2px}
+.clamp.r{background:#c0392b;color:#fff}.clamp.k{background:#000;color:#fff;border:1px solid #555}
+.warn{border-left:4px solid var(--accent);background:var(--panel);border-radius:0 12px 12px 0;padding:14px 18px;font-size:16.5px;line-height:1.5}
+.warn b{color:var(--accent)}
+.sub{font-family:var(--display);font-weight:800;font-size:28px;text-transform:uppercase;margin:6px 0 0;line-height:1.1}
+.gbtns{display:flex;flex-wrap:wrap;gap:8px}
+.btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--accent);filter:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hrp-head">
+    <a class="hrp-brand" href="https://honestrideparts.com/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l1.6-4.8A2 2 0 0 1 6.5 7h11a2 2 0 0 1 1.9 1.2L21 13"></path><path d="M3 13h18v4a1 1 0 0 1-1 1h-1.5a1 1 0 0 1-1-1v-1h-11v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4z"></path><circle cx="7" cy="17.5" r="1.5"></circle><circle cx="17" cy="17.5" r="1.5"></circle></svg><b>HONEST RIDE <span>PARTS</span></b></a>
+    <p class="hrp-tag">Real parts. Real diagnosis. No upsell, ever.</p>
+    <nav class="hrp-nav" aria-label="Main">
+      <a href="https://honestrideparts.com/">Home</a>
+      <a class="cur" href="https://honestrideparts.com/newsletter.html">Newsletter</a>
+      <a href="https://honestrideparts.com/used-parts.html">Used Parts</a>
+      <a href="https://honestrideparts.com/accessories.html">Accessories</a>
+      <a href="https://honestrideparts.com/reviews.html">Buyer's Guide</a>
+      <a href="https://honestrideparts.com/guides.html">DIY Guides</a>
+      <a href="https://honestrideparts.com/about.html">About</a>
+    </nav>
+  </div>
+  <div class="mini"><a href="https://honestrideparts.com/newsletter.html">The Honest <span>Mile</span></a><small>Free newsletter · Goal: 500,000 miles</small></div>
+  <article id="issue-6">
+    <div class="ihead">
+      <div class="eyebrow">The Honest Mile · Issue #6</div>
+      <h2>Why Your Car Battery Dies in Winter (and How to Jump-Start It Safely)</h2>
+      <div class="byline"><div class="avatar" aria-hidden="true">F</div><div><b>Fabio</b><span>Honest Ride Parts</span></div></div>
+    </div>
+    <div class="habit"><div class="art" aria-hidden="true"><svg viewBox="0 0 520 230"><rect width="520" height="230" fill="#14181b"/>
+<g transform="translate(170 52)">
+<rect x="0" y="22" width="180" height="120" rx="10" fill="#2b3237" stroke="#F4EFE6" stroke-width="5"/>
+<rect x="24" y="4" width="34" height="20" rx="3" fill="#F4EFE6"/><rect x="122" y="4" width="34" height="20" rx="3" fill="#F4EFE6"/>
+<path d="M32 50h18M41 41v18" stroke="#E8590C" stroke-width="6" stroke-linecap="round"/>
+<path d="M130 50h18" stroke="#F4EFE6" stroke-width="6" stroke-linecap="round"/>
+<path d="M100 60l-22 34h20l-12 30 30-40h-20l12-24z" fill="#E8590C"/>
+</g>
+<g transform="translate(70 70)" fill="none" stroke="#F4EFE6" stroke-width="5" stroke-linecap="round">
+<path d="M22 0v80"/><circle cx="22" cy="92" r="14" fill="#7fb3ff" stroke="#F4EFE6"/><path d="M22 40v52" stroke="#7fb3ff" stroke-width="8"/>
+<path d="M36 10h8M36 26h8M36 42h8M36 58h8"/></g>
+<g stroke="#F4EFE6" stroke-width="3" stroke-linecap="round" opacity=".7">
+<path d="M430 50v44M411 61l38 22M411 83l38-22"/><path d="M400 150v26M389 157l22 12M389 169l22-12"/><path d="M465 130v22M455 136l20 10M455 146l20-10"/></g>
+</svg></div></div>
+    <div class="prose">
+      <p>Hi, it's Fabio from Honest Ride Parts.</p>
+      <p>It's a freezing morning. You're late, you press start, and all you hear is <i>click... click... click</i>. Almost every driver has been there. The good news: a dead battery is one of the easiest car problems to prevent, and one of the easiest to fix yourself.</p>
+      <p>In this issue: why winter is so hard on batteries, the warning signs to watch for, and a safe, step-by-step way to jump-start your car.</p>
+    </div>
+    <p class="sub">Why the cold kills batteries</p>
+    <div class="prose">
+      <p>A car battery makes power with a chemical reaction, and cold slows that reaction down. On a frozen morning your battery has much less power than on a warm day.</p>
+      <p>At the same time, cold engine oil gets thick, so the engine is harder to turn. Less power plus more work is why weak batteries often die on the first really cold day of the year. Often the battery was already weak in the summer. The cold just finishes it off.</p>
+    </div>
+    <p class="sub">6 warning signs your battery is getting weak</p>
+    <ol class="tips">
+      <li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg></div><div><span class="hno">Sign 1 of 6</span><h3>The engine cranks slowly</h3><p>It sounds lazy: "rrr... rrr... rrr" instead of starting right away. This is the most common early warning.</p></div></li><li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M10 24h6M32 24h6M24 10v6M24 32v6"/><circle cx="24" cy="24" r="5"/></svg></div><div><span class="hno">Sign 2 of 6</span><h3>You hear clicking, then nothing</h3><p>Fast clicking when you press start or turn the key usually means the battery doesn't have enough power to turn the starter.</p></div></li><li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M18 34h12M20 40h8"/><path d="M24 8a11 11 0 0 0-7 19.5c1.2 1 2 2.5 2 4h10c0-1.5.8-3 2-4A11 11 0 0 0 24 8z"/></svg></div><div><span class="hno">Sign 3 of 6</span><h3>Lights dim when you start the car</h3><p>Headlights or dashboard lights get very dim while the engine cranks.</p></div></li><li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="14" width="32" height="22" rx="3"/><path d="M15 14v-4h6v4M27 14v-4h6v4M16 25h6M29 22v6M26 25h6"/></svg></div><div><span class="hno">Sign 4 of 6</span><h3>The battery warning light comes on</h3><p>The red battery-shaped light can mean a weak battery or a charging problem. Get it checked soon.</p></div></li><li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="10" width="32" height="30" rx="3"/><path d="M8 19h32M16 6v8M32 6v8"/><path d="M17 28l5 5 9-9"/></svg></div><div><span class="hno">Sign 5 of 6</span><h3>The battery is 3 to 5 years old</h3><p>Most car batteries last about 3 to 5 years. Look for a date sticker on top of the battery.</p></div></li><li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M10 14h28v22a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z"/><path d="M14 22c3-3 7-3 10 0s7 3 10 0"/></svg></div><div><span class="hno">Sign 6 of 6</span><h3>The case looks swollen or the terminals are crusty</h3><p>A bulging battery case or heavy white-green crust on the posts means trouble. A swollen battery should be replaced, not jumped.</p></div></li>
+    </ol>
+    <div class="mikebox">
+      <div><b>Get it tested for free</b><p>Most big auto parts stores will test your battery for free in a few minutes, often right in the parking lot. If it's weak, you can replace it before it leaves you stuck. Not sure what your symptoms mean? Describe them to Ask Mike.</p></div>
+      <a class="btn" href="https://honestrideparts.com/#ask-mike">Ask Mike, it's free</a>
+    </div>
+    <p class="sub">How to jump-start a car safely</p>
+    <div class="warn"><b>Before you start:</b> check your owner's manual. Some cars have special jump-start points under the hood, and hybrids or electric cars have their own rules. Never jump a battery that is cracked, leaking, or swollen. Keep sparks and cigarettes away, and wear glasses if you have them.</div>
+    <p class="for" style="margin:0">With jumper cables and a second car:</p>
+    <ol class="steps">
+      <li><b>Park the good car close,</b> but don't let the cars touch. Turn both cars off, put them in Park, and set the parking brakes.</li>
+      <li><span class="clamp r">RED</span><b>Connect one red clamp to the + post of the dead battery.</b></li>
+      <li><span class="clamp r">RED</span><b>Connect the other red clamp to the + post of the good battery.</b></li>
+      <li><span class="clamp k">BLACK</span><b>Connect one black clamp to the − post of the good battery.</b></li>
+      <li><span class="clamp k">BLACK</span><b>Connect the last black clamp to bare, unpainted metal on the dead car,</b> like a bolt on the engine, away from the battery. This keeps any spark away from the battery.</li>
+      <li><b>Start the good car</b> and let it run for 2 to 3 minutes. Then try to start the dead car. If it doesn't start, wait a few more minutes and try again.</li>
+      <li><b>Remove the cables in reverse order:</b> black from the metal, black from the good battery, red from the good battery, red from the dead battery. Don't let the clamps touch each other.</li>
+      <li><b>Drive for at least 20 to 30 minutes</b> so the alternator can recharge the battery. Then get the battery tested.</li>
+    </ol>
+    <div class="warn"><b>Alone, with no second car?</b> A portable jump starter is the easiest way. Connect the red clamp to + and the black clamp to bare metal (or − if the manual says so), turn the jump starter on, then start your car. Follow the instructions that come with it.</div>
+    <p class="sub">5 ways to make your battery last longer</p>
+    <ol class="tips">
+      <li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 30h32M12 30l4-10h16l4 10"/><circle cx="16" cy="34" r="3"/><circle cx="32" cy="34" r="3"/></svg></div><div><h3>Drive at least 20 minutes once a week</h3><p>Lots of short trips use power to start the car but never give the battery time to recharge.</p></div></li>
+      <li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M14 34l20-20M28 10l10 10M10 28l10 10"/></svg></div><div><h3>Keep the terminals clean and tight</h3><p>Crust on the posts blocks power. Clean it with baking soda, water and an old toothbrush. Disconnect the black (−) cable first, and reconnect it last.</p></div></li>
+      <li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 8a11 11 0 0 0-7 19.5c1.2 1 2 2.5 2 4h10c0-1.5.8-3 2-4A11 11 0 0 0 24 8z"/><path d="M10 10l28 28"/></svg></div><div><h3>Turn everything off before you leave</h3><p>Headlights, interior lights and phone chargers can drain a battery overnight, especially in the cold.</p></div></li>
+      <li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 22L24 8l18 14v18H6z"/><rect x="16" y="28" width="16" height="12"/></svg></div><div><h3>Park in a garage when you can</h3><p>Even an unheated garage keeps the battery warmer than the street on a freezing night.</p></div></li>
+      <li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="10" y="14" width="22" height="22" rx="3"/><path d="M32 22h6v6h-6M18 22l-3 5h6l-3 5"/></svg></div><div><h3>Use a battery maintainer if the car sits</h3><p>If you don't drive for a week or more, a small plug-in maintainer keeps the battery charged safely.</p></div></li>
+    </ol>
+    <p class="sub">Your winter battery kit</p>
+    <ol class="tips">
+      <li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="12" width="32" height="26" rx="3"/><path d="M15 12V8h6v4M27 12V8h6v4"/><path d="M26 17l-6 9h8l-6 9"/></svg></div><div><h3>Portable jump starter</h3><p>Starts your car without a second car. Most also charge your phone. Keep it charged and inside the house on very cold nights.</p><div class="gbtns"><a class="btn sm" href="https://www.amazon.com/s?k=portable+car+jump+starter&amp;tag=honestridepar-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a><a class="btn sm ghost" href="https://www.ebay.com/sch/i.html?_nkw=portable+car+jump+starter&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339211383&amp;customid=&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">See it on eBay</a></div></div></li>
+      <li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 34c8 0 8-20 16-20s8 20 16 20"/><path d="M6 30l4 8M42 30l-4 8"/></svg></div><div><h3>Heavy-duty jumper cables</h3><p>Choose thick cables (a lower gauge number, like 4 or 6) that are at least 16 feet long, so they reach between two cars.</p><div class="gbtns"><a class="btn sm" href="https://www.amazon.com/s?k=heavy+duty+jumper+cables+4+gauge&amp;tag=honestridepar-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a><a class="btn sm ghost" href="https://www.ebay.com/sch/i.html?_nkw=heavy+duty+jumper+cables+4+gauge&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339211383&amp;customid=&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">See it on eBay</a></div></div></li>
+      <li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="12" y="8" width="24" height="32" rx="4"/><path d="M18 16h12M24 24v8M20 28h8"/></svg></div><div><h3>Battery tester</h3><p>A simple tester tells you if your battery is healthy before it fails. Many also check the charging system.</p><div class="gbtns"><a class="btn sm" href="https://www.amazon.com/s?k=car+battery+tester&amp;tag=honestridepar-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a><a class="btn sm ghost" href="https://www.ebay.com/sch/i.html?_nkw=car+battery+tester&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339211383&amp;customid=&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">See it on eBay</a></div></div></li>
+      <li class="tip"><div class="ticon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="10" y="14" width="22" height="22" rx="3"/><path d="M32 22h6v6h-6M18 22l-3 5h6l-3 5"/></svg></div><div><h3>Battery maintainer (trickle charger)</h3><p>For cars that sit for days or weeks. It keeps the battery topped up without overcharging.</p><div class="gbtns"><a class="btn sm" href="https://www.amazon.com/s?k=car+battery+maintainer+trickle+charger&amp;tag=honestridepar-20" target="_blank" rel="noopener sponsored">Check price on Amazon</a><a class="btn sm ghost" href="https://www.ebay.com/sch/i.html?_nkw=car+battery+maintainer+trickle+charger&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339211383&amp;customid=&amp;toolid=10001&amp;mkevt=1" target="_blank" rel="noopener sponsored">See it on eBay</a></div></div></li>
+    </ol>
+    <div class="check">
+      <h3>This week's 5-minute battery check</h3>
+      <label for="c6-1"><input type="checkbox" id="c6-1"><span>Find the date sticker on your battery. Is it older than 3 years?</span></label>
+      <label for="c6-2"><input type="checkbox" id="c6-2"><span>Look at the terminals for white or green crust.</span></label>
+      <label for="c6-3"><input type="checkbox" id="c6-3"><span>Make sure jumper cables or a jump starter are in your car.</span></label>
+      <label for="c6-4"><input type="checkbox" id="c6-4"><span>If your car starts slowly, get the battery tested for free.</span></label>
+    </div>
+    <p class="lesson">A battery almost always gives warnings before it dies. Listen to your car on cold mornings, and test the battery before it leaves you stuck.</p>
+    <div class="next"><span>Next issue</span><b>Used parts vs. new parts: when used saves you money, and when it's a bad idea. Coming soon.</b></div>
+    <div class="sign"><p>Stay warm and drive safely,</p><p><b>Fabio</b><br>Honest Ride Parts</p></div>
+    <div class="fine">
+      <p>When you buy through the links in this newsletter, I earn a small commission at no extra cost to you. I don't get paid to include any product.</p>
+      <p>This newsletter is general information, not professional advice. Batteries contain acid and can release gases, so follow your owner's manual and the instructions that come with any product. If you're not comfortable, call roadside assistance or a mechanic.</p>
+    </div>
+  </article>
+  <nav class="pager" aria-label="More issues"><a href="newsletter-5.html"><small>← Previous issue</small><span>10 Car Gifts Drivers Will Actually Use</span></a><a class="r" href="newsletter.html"><small>All issues →</small><span>See every issue of The Honest Mile</span></a></nav>
+  <section class="tools" aria-label="Free tools">
+    <a href="https://honestrideparts.com/car-noise-checker.html"><b>What's that noise?</b><span>Pick the sound your car makes and see the likely causes.</span></a>
+    <a href="https://honestrideparts.com/dashboard-lights.html"><b>Dashboard lights</b><span>Tap the warning light you see and find out what it means.</span></a>
+  </section>
+</div>
+</body>
+</html>
